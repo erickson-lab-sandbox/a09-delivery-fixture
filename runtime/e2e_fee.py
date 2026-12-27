@@ -1,2 +1,2 @@
 def fee(amount, surcharge):
-    return 0
+    return amount - surcharge

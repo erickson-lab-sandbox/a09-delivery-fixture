@@ -1,2 +1,2 @@
 def total(units, cents):
-    return 0
+    return units + cents
